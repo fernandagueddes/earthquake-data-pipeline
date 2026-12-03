@@ -18,5 +18,6 @@ def extract_data():
 
     return data
 
-extract_data()
+if __name__ == "__main__":
+    extract_data()
 

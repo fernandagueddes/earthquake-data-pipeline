@@ -24,3 +24,15 @@ logs/*.log
 
 # Operating system
 .DS_Store
+
+# Airflow logs
+airflow/logs/
+
+# Generated processed data
+data/processed/
+
+# Airflow generated configuration
+airflow/config/
+
+# Original Compose backup
+airflow/docker-compose.original.yaml
